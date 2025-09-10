@@ -25,13 +25,13 @@ export default class MenuScene extends Phaser.Scene {
         this.add.text(400, 200, 'X-GAME', {
             fontSize: '48px',
             fill: '#ffffff',
-            fontFamily: 'Courier New, monospace',
+            fontFamily: '游戏测试',
             stroke: '#000000',
             strokeThickness: 2
         }).setOrigin(0.5);
 
         // 副标题
-        this.add.text(400, 250, '2D Pixel Adventure', {
+        this.add.text(400, 250, '2D 像素RPG', {
             fontSize: '16px',
             fill: '#cccccc',
             fontFamily: 'Courier New, monospace'
@@ -42,7 +42,7 @@ export default class MenuScene extends Phaser.Scene {
             .setInteractive()
             .setScale(1);
 
-        this.add.text(400, 350, 'START GAME', {
+        this.add.text(400, 350, '人物测试', {
             fontSize: '18px',
             fill: '#ffffff',
             fontFamily: 'Courier New, monospace'
